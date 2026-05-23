@@ -1,0 +1,8 @@
+﻿# Model files
+*.gguf
+*.gguf.*
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
